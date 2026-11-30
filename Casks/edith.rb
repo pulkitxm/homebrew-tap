@@ -1,6 +1,6 @@
 cask "edith" do
-  version "1.0.38"
-  sha256 "45ea5186c8a7447e59ef51d08418e35851852887df8c3a881315990195797170"
+  version "1.0.39"
+  sha256 "fdd850a5199f21a92c4cabcd249be7ffb1d4fd76f9a1a3b7ab3f0b59be75722a"
 
   url "https://github.com/pulkitxm/getedith.pro/releases/download/v#{version}/Edith.dmg",
       verified: "github.com/pulkitxm/getedith.pro/"
