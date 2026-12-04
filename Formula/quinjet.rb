@@ -1,19 +1,19 @@
 class Quinjet < Formula
   desc "Fast, live, keyboard-first Git source-control interface for the terminal"
   homepage "https://quinjet.pulkit.page/"
-  version "0.0.93"
+  version "0.0.94"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/pulkitxm/quinjet/releases/download/v#{version}/quinjet-macos-aarch64",
           verified: "github.com/pulkitxm/quinjet/"
-      sha256 "166e1131fa24d623752e5e3df69b3c00bc1cbe6c20fb9b9f8e502b113abb5b3a"
+      sha256 "35cbe2deed91cf9f5d3643623bd4fc29eb4de3b016033b66a708063b86170d20"
     end
     on_intel do
       url "https://github.com/pulkitxm/quinjet/releases/download/v#{version}/quinjet-macos-x86_64",
           verified: "github.com/pulkitxm/quinjet/"
-      sha256 "327db676926aa330b148c8353662e376c34eee00f3632c21cce0ef9bb794d05d"
+      sha256 "d611049cbde1d92583b50c7ed5910183a4e7401c232c708fa13735e2662cac7d"
     end
   end
 
@@ -21,12 +21,12 @@ class Quinjet < Formula
     on_arm do
       url "https://github.com/pulkitxm/quinjet/releases/download/v#{version}/quinjet-linux-aarch64",
           verified: "github.com/pulkitxm/quinjet/"
-      sha256 "5d97e4a795efd07849857fb1ea0501b886c2dc0fbb009678b7125c6c8887d929"
+      sha256 "7d13a4529c30c9da8e58cdcce7b14d6279689f5f47296a344fac239f3a796e1d"
     end
     on_intel do
       url "https://github.com/pulkitxm/quinjet/releases/download/v#{version}/quinjet-linux-x86_64",
           verified: "github.com/pulkitxm/quinjet/"
-      sha256 "ac272cd04e83d0b14bfef31b520a7da59eba0bbad69ffabbe84480a28797683b"
+      sha256 "00e57041ab27dcbe835a4108b6aaaaca33e822e56e8e2a21339100da2b2ff1b1"
     end
   end
 
