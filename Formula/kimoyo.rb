@@ -10,27 +10,27 @@ class Kimoyo < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/pulkitxm/kimoyo/releases/download/v0.2.0/kimoyo-macos-aarch64",
+      url "https://github.com/pulkitxm/kimoyo/releases/download/v0.3.0/kimoyo-macos-aarch64",
           verified: "github.com/pulkitxm/kimoyo/"
-      sha256 "e5aea8235c52a8927110f0684ff53ef009a0bd7a87c595377c2b9062f27c5e2b"
+      sha256 "fc8784fd6d72c78001338f67cc566f10f24e56132f1aee60dc95cfce15ee3320"
     end
     on_intel do
-      url "https://github.com/pulkitxm/kimoyo/releases/download/v0.2.0/kimoyo-macos-x86_64",
+      url "https://github.com/pulkitxm/kimoyo/releases/download/v0.3.0/kimoyo-macos-x86_64",
           verified: "github.com/pulkitxm/kimoyo/"
-      sha256 "bf1151c691c1ad76083b67283c073c4fece5c1f13b7d66c008975be689219213"
+      sha256 "147c1a4745123035c587a3b8a293e1050f6aa9f7337ff01e61a7eab66021357c"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/pulkitxm/kimoyo/releases/download/v0.2.0/kimoyo-linux-aarch64",
+      url "https://github.com/pulkitxm/kimoyo/releases/download/v0.3.0/kimoyo-linux-aarch64",
           verified: "github.com/pulkitxm/kimoyo/"
-      sha256 "a62414f670a3b3306ef73380ed9a69f1aea1556b5d36d914a0b2e1e25977dd4e"
+      sha256 "61fe7affeea6ad0151b6524ae7851697122c2f97e3ca594b8e2d7e3995b9a80f"
     end
     on_intel do
-      url "https://github.com/pulkitxm/kimoyo/releases/download/v0.2.0/kimoyo-linux-x86_64",
+      url "https://github.com/pulkitxm/kimoyo/releases/download/v0.3.0/kimoyo-linux-x86_64",
           verified: "github.com/pulkitxm/kimoyo/"
-      sha256 "7ef473fd3ce8109917f5f55ea3f8da0ee4a6a08b9a79b76cca8f3bda4972014d"
+      sha256 "7c17d80492c58e0a5e492551893406154863c8befebd47386f97c308bffb87a7"
     end
   end
 
