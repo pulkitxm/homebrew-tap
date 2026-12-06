@@ -1,0 +1,51 @@
+name: Update formulae
+
+on:
+  schedule:
+    - cron: '23 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update
+  cancel-in-progress: false
+
+jobs:
+  kimoyo:
+    name: Kimoyo
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          persist-credentials: false
+      - name: Take the manifest from the latest release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          release="$RUNNER_TEMP/release"
+          if ! gh release view --repo pulkitxm/kimoyo --json assets --jq '.assets[].name' | grep -qx 'kimoyo.rb'; then
+            echo "::notice::the latest Kimoyo release has no kimoyo.rb yet"
+            exit 0
+          fi
+          gh release download --repo pulkitxm/kimoyo --dir "$release" --pattern kimoyo.rb --pattern SHA256SUMS
+          (cd "$release" && grep ' kimoyo.rb$' SHA256SUMS | sha256sum --check --quiet)
+          ruby -c "$release/kimoyo.rb" >/dev/null
+          cp "$release/kimoyo.rb" Formula/kimoyo.rb
+      - name: Commit a new version
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add Formula/kimoyo.rb
+          if git diff --cached --quiet; then
+            echo "kimoyo is current"
+            exit 0
+          fi
+          curl -fsSL -o "$RUNNER_TEMP/pukbot" https://github.com/pulkitxm/pukbot/releases/download/v0.3.37/pukbot-linux-x86_64
+          echo "a16ec77ffd424cd2a3f81c72c5546dca410d84d52e4f7fad67edcf7ffa2983af  $RUNNER_TEMP/pukbot" | sha256sum -c -
+          chmod +x "$RUNNER_TEMP/pukbot"
+          git config user.name Pulkit
+          git config user.email 65671483+pulkitxm@users.noreply.github.com
+          "$RUNNER_TEMP/pukbot" commit create --repo "$GITHUB_REPOSITORY" --branch main \
+            --message "Update the Kimoyo formula to $(grep -oE "download/v[0-9.]+/" Formula/kimoyo.rb | head -1 | tr -d "a-z/")" --json
