@@ -10,27 +10,27 @@ class Kimoyo < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/pulkitxm/kimoyo/releases/download/v0.4.0/kimoyo-macos-aarch64.tar.xz",
-          verified: "github.com/pulkitxm/kimoyo/"
-      sha256 "c5e44520f36bc2bd078155ebc5f451b14a942f67119881997eaff9c13733a2cd"
+      url "https://github.com/getEdith/kimoyo/releases/download/v0.5.0/kimoyo-macos-aarch64.tar.xz",
+          verified: "github.com/getEdith/kimoyo/"
+      sha256 "500d1e69667beb12fd82f73abba530332c86b7db402af3a40642aeb9d3429ca5"
     end
     on_intel do
-      url "https://github.com/pulkitxm/kimoyo/releases/download/v0.4.0/kimoyo-macos-x86_64.tar.xz",
-          verified: "github.com/pulkitxm/kimoyo/"
-      sha256 "6262d1e0febf1b1689165b1789bc72374b68e02669b2178ce57f3c019574da89"
+      url "https://github.com/getEdith/kimoyo/releases/download/v0.5.0/kimoyo-macos-x86_64.tar.xz",
+          verified: "github.com/getEdith/kimoyo/"
+      sha256 "4948bff5c206d140b2f088e836706dcccd21e8ff2bca37b145780c8053b3380b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/pulkitxm/kimoyo/releases/download/v0.4.0/kimoyo-linux-aarch64.tar.xz",
-          verified: "github.com/pulkitxm/kimoyo/"
-      sha256 "5011081ebc4de74551e2e23648e1caccf221a5f2894f094a05720f6b0a954a11"
+      url "https://github.com/getEdith/kimoyo/releases/download/v0.5.0/kimoyo-linux-aarch64.tar.xz",
+          verified: "github.com/getEdith/kimoyo/"
+      sha256 "49b4ae943abbd40cce21c41ed3dbe2dba5f310bdfabdea2f8f80f1989a1ef1cd"
     end
     on_intel do
-      url "https://github.com/pulkitxm/kimoyo/releases/download/v0.4.0/kimoyo-linux-x86_64.tar.xz",
-          verified: "github.com/pulkitxm/kimoyo/"
-      sha256 "f610400dfa2acdd73913f3ccc6324d8f2a65de75faf714f2e808be2c3d40d237"
+      url "https://github.com/getEdith/kimoyo/releases/download/v0.5.0/kimoyo-linux-x86_64.tar.xz",
+          verified: "github.com/getEdith/kimoyo/"
+      sha256 "f02a4163e3b8d0f29257983447befeda39123e33d5a8c12cddd6349fb37d15be"
     end
   end
 
