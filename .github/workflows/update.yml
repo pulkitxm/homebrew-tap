@@ -49,3 +49,42 @@ jobs:
           git config user.email 65671483+pulkitxm@users.noreply.github.com
           "$RUNNER_TEMP/pukbot" commit create --repo "$GITHUB_REPOSITORY" --branch main \
             --message "Update the Kimoyo formula to $(grep -oE "download/v[0-9.]+/" Formula/kimoyo.rb | head -1 | tr -d "a-z/")" --json
+
+  rasp:
+    name: Rasp
+    needs: kimoyo
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          persist-credentials: false
+      - name: Take the manifest from the latest release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          release="$RUNNER_TEMP/release"
+          if ! gh release view --repo pulkitxm/rasp --json assets --jq '.assets[].name' | grep -qx 'rasp.rb'; then
+            echo "::notice::the latest Rasp release has no rasp.rb yet"
+            exit 0
+          fi
+          gh release download --repo pulkitxm/rasp --dir "$release" --pattern rasp.rb --pattern SHA256SUMS
+          (cd "$release" && grep ' rasp.rb$' SHA256SUMS | sha256sum --check --quiet)
+          ruby -c "$release/rasp.rb" >/dev/null
+          cp "$release/rasp.rb" Formula/rasp.rb
+      - name: Commit a new version
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add Formula/rasp.rb
+          if git diff --cached --quiet; then
+            echo "rasp is current"
+            exit 0
+          fi
+          curl -fsSL -o "$RUNNER_TEMP/pukbot" https://github.com/pulkitxm/pukbot/releases/download/v0.3.37/pukbot-linux-x86_64
+          echo "a16ec77ffd424cd2a3f81c72c5546dca410d84d52e4f7fad67edcf7ffa2983af  $RUNNER_TEMP/pukbot" | sha256sum -c -
+          chmod +x "$RUNNER_TEMP/pukbot"
+          git config user.name Pulkit
+          git config user.email 65671483+pulkitxm@users.noreply.github.com
+          "$RUNNER_TEMP/pukbot" commit create --repo "$GITHUB_REPOSITORY" --branch main \
+            --message "Update the Rasp formula to $(grep -oE "download/v[0-9.]+/" Formula/rasp.rb | head -1 | tr -d "a-z/")" --json
