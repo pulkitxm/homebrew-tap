@@ -10,27 +10,27 @@ class Rasp < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/pulkitxm/rasp/releases/download/v0.1.1/rasp-aarch64-apple-darwin.tar.xz",
+      url "https://github.com/pulkitxm/rasp/releases/download/v0.1.2/rasp-aarch64-apple-darwin.tar.xz",
           verified: "github.com/pulkitxm/rasp/"
-      sha256 "c921e491bd4d40a558781065953b8f8cfafc67ce4e910ee61595715d203a91cb"
+      sha256 "a038474191aa673707bbe4909dfebf92569e6e0b5ce324247f079aac42ed76ec"
     end
     on_intel do
-      url "https://github.com/pulkitxm/rasp/releases/download/v0.1.1/rasp-x86_64-apple-darwin.tar.xz",
+      url "https://github.com/pulkitxm/rasp/releases/download/v0.1.2/rasp-x86_64-apple-darwin.tar.xz",
           verified: "github.com/pulkitxm/rasp/"
-      sha256 "bef77adcd48a056ac8662a39c2192c3165a9dac16c7392c7875ea70da9c0f9a4"
+      sha256 "8c14a39fda74a1df517d6c0dd0c9f25b93f4caeaad09d1ee0195e895d6f71ba8"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/pulkitxm/rasp/releases/download/v0.1.1/rasp-aarch64-unknown-linux-musl.tar.xz",
+      url "https://github.com/pulkitxm/rasp/releases/download/v0.1.2/rasp-aarch64-unknown-linux-musl.tar.xz",
           verified: "github.com/pulkitxm/rasp/"
-      sha256 "b97db12ae962af1931d779aa7da437b70033ddd9224fa9d1076cae0ca0a19f0a"
+      sha256 "da996c2f2dc09bdf6a17a84aecf109108d17fb1657c7b044895d94e585bda9eb"
     end
     on_intel do
-      url "https://github.com/pulkitxm/rasp/releases/download/v0.1.1/rasp-x86_64-unknown-linux-musl.tar.xz",
+      url "https://github.com/pulkitxm/rasp/releases/download/v0.1.2/rasp-x86_64-unknown-linux-musl.tar.xz",
           verified: "github.com/pulkitxm/rasp/"
-      sha256 "bc37b9bfad039d8e2b413154ab70dd1d3d64779de1b1d1a5fba61c660c3f9cce"
+      sha256 "e2b2816bf91c489a3f88355dce43a366c17e7caa078852d1d94da489fb802b00"
     end
   end
 
