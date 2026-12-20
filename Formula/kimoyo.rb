@@ -10,27 +10,27 @@ class Kimoyo < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/getEdith/kimoyo/releases/download/v0.7.17/kimoyo-macos-aarch64.tar.xz",
+      url "https://github.com/getEdith/kimoyo/releases/download/v0.7.18/kimoyo-macos-aarch64.tar.xz",
           verified: "github.com/getEdith/kimoyo/"
-      sha256 "5d865b23682ec3082a3bdd16a3ba16cb3d71666818b36b6a1bd9ad1d0a4b44a6"
+      sha256 "d436a9f44c4b0cfdcf9dc2fafff358b108b911524a508ebb724bf5501239b82c"
     end
     on_intel do
-      url "https://github.com/getEdith/kimoyo/releases/download/v0.7.17/kimoyo-macos-x86_64.tar.xz",
+      url "https://github.com/getEdith/kimoyo/releases/download/v0.7.18/kimoyo-macos-x86_64.tar.xz",
           verified: "github.com/getEdith/kimoyo/"
-      sha256 "db0d0e93154c009fd7af1be1367aa835ce1fcbec7d52b9fc29c8f9f67965e9b0"
+      sha256 "dff6f1ed10d4a23b305d0e251a0d11bf8d08b68cbbe3199f3771e13fab432183"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/getEdith/kimoyo/releases/download/v0.7.17/kimoyo-linux-aarch64.tar.xz",
+      url "https://github.com/getEdith/kimoyo/releases/download/v0.7.18/kimoyo-linux-aarch64.tar.xz",
           verified: "github.com/getEdith/kimoyo/"
-      sha256 "c60c9824ecb381b81fda459279703e4fc2226b8d693c848abf89950c76242f7f"
+      sha256 "defa12e611281b6d338f31e97d86f40a13b2e42d906506cf896476d9ff4de1ae"
     end
     on_intel do
-      url "https://github.com/getEdith/kimoyo/releases/download/v0.7.17/kimoyo-linux-x86_64.tar.xz",
+      url "https://github.com/getEdith/kimoyo/releases/download/v0.7.18/kimoyo-linux-x86_64.tar.xz",
           verified: "github.com/getEdith/kimoyo/"
-      sha256 "9cd4de28e23bfc9799cc12125ad4a5c8963bec4c960306b2364075d956e8b75b"
+      sha256 "8cc078399d3b654321345dabcb7646bbbab262e7457bf9a3fa61487aed4c6d66"
     end
   end
 
