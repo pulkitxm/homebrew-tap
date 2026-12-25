@@ -1,8 +1,8 @@
 cask "orbweave" do
-  version "0.1.0"
+  version "0.1.1"
 
   on_macos do
-    sha256 "8c1316ea1d5e880aa6ef14323574965a1043745cdd890889651b51236a9b5d7d"
+    sha256 "8da228c6d44670cd58bee95963b26f07d91d9ac6218557f66e81f2de3731fdec"
 
     url "https://github.com/pulkitxm/orbweave/releases/download/v#{version}/orbweave-#{version}-macos-universal.app.zip"
 
@@ -20,13 +20,13 @@ cask "orbweave" do
   end
   on_linux do
     on_arm do
-      sha256 "96a6026b62c7f4f5d8a8439208392cb46417a2c6d45564e593ca4ee571fc5605"
+      sha256 "26310e0ff68385ce46bf1c6c44f6d35615677e454f95add82667bf0b529323e0"
       url "https://github.com/pulkitxm/orbweave/releases/download/v#{version}/orbweave-#{version}-linux-arm64.tar.gz"
 
       binary "orbweave-#{version}-linux-arm64/bin/orbweave"
     end
     on_intel do
-      sha256 "1bfe704fa5e2cdbbc8191d10b3baa6611860b19474300a239d14c7963dcb98ab"
+      sha256 "529e4a2f9b8dc4f82fb8c2305d3ab2b69b13b9230f17bb8735f66eab5e995085"
       url "https://github.com/pulkitxm/orbweave/releases/download/v#{version}/orbweave-#{version}-linux-x64.tar.gz"
 
       binary "orbweave-#{version}-linux-x64/bin/orbweave"
