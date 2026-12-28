@@ -1,7 +1,9 @@
 class Rasp < Formula
-  desc "Policy checks, formatters, linters and type checkers in one fast binary"
+  desc "Policy checks, formatters and linters in one fast binary"
   homepage "https://rasp.pulkit.page"
+  version "0.1.7"
   license "MIT"
+  version_scheme 1
 
   livecheck do
     url :stable
@@ -10,32 +12,33 @@ class Rasp < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/pulkitxm/rasp/releases/download/v0.1.6/rasp-aarch64-apple-darwin.tar.xz",
+      url "https://github.com/pulkitxm/rasp/releases/download/v0.1.7/rasp-aarch64-apple-darwin.tar.xz",
           verified: "github.com/pulkitxm/rasp/"
-      sha256 "3561bbf04b772c57f1653480c775cce97b6f29b5f07c43f1bc403623d060c103"
+      sha256 "b928031a434e0dc6b9afecf1f14c2bf85104d7bef81df158d1007059781b0dae"
     end
     on_intel do
-      url "https://github.com/pulkitxm/rasp/releases/download/v0.1.6/rasp-x86_64-apple-darwin.tar.xz",
+      url "https://github.com/pulkitxm/rasp/releases/download/v0.1.7/rasp-x86_64-apple-darwin.tar.xz",
           verified: "github.com/pulkitxm/rasp/"
-      sha256 "65e227b3ceba05fad1ef0664c03edb121741cfaf6f764da9cfe7eb4d08b65b20"
+      sha256 "e0fc3672e912c461ee6ed42da35fa7801432b873c8de859de295274f36c6c58e"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/pulkitxm/rasp/releases/download/v0.1.6/rasp-aarch64-unknown-linux-musl.tar.xz",
+      url "https://github.com/pulkitxm/rasp/releases/download/v0.1.7/rasp-aarch64-unknown-linux-musl.tar.xz",
           verified: "github.com/pulkitxm/rasp/"
-      sha256 "af2283731a4b8f1d6053febe592dd33ea13754b46085dc34ccaace9c4f7e8b6f"
+      sha256 "055d69cdada75c6aec2f338227f1ffcdede49707d01e25f03c9967a7f856c0f2"
     end
     on_intel do
-      url "https://github.com/pulkitxm/rasp/releases/download/v0.1.6/rasp-x86_64-unknown-linux-musl.tar.xz",
+      url "https://github.com/pulkitxm/rasp/releases/download/v0.1.7/rasp-x86_64-unknown-linux-musl.tar.xz",
           verified: "github.com/pulkitxm/rasp/"
-      sha256 "d1b9bcd48ab251a71dcd914b608a964323cc849b26fdf47b4f17be4eb9339d9d"
+      sha256 "8418f66a6e4edd31042407ee059a5927a3c580d445aa45b84c0d4bac5f3d4a57"
     end
   end
 
   def install
     bin.install "rasp"
+    prefix.install "LICENSE", "THIRD-PARTY-LICENSES.txt"
   end
 
   test do
