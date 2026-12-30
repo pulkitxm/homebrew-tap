@@ -1,7 +1,7 @@
 class Rasp < Formula
   desc "Policy checks, formatters and linters in one fast binary"
   homepage "https://rasp.pulkit.page"
-  version "0.1.7"
+  version "0.1.8"
   license "MIT"
   version_scheme 1
 
@@ -12,27 +12,27 @@ class Rasp < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/pulkitxm/rasp/releases/download/v0.1.7/rasp-aarch64-apple-darwin.tar.xz",
+      url "https://github.com/pulkitxm/rasp/releases/download/v0.1.8/rasp-aarch64-apple-darwin.tar.xz",
           verified: "github.com/pulkitxm/rasp/"
-      sha256 "b928031a434e0dc6b9afecf1f14c2bf85104d7bef81df158d1007059781b0dae"
+      sha256 "ad15ce6812530f49dc8f6ea1df632c38f83a26f5059e8660f32a30dc88ce7352"
     end
     on_intel do
-      url "https://github.com/pulkitxm/rasp/releases/download/v0.1.7/rasp-x86_64-apple-darwin.tar.xz",
+      url "https://github.com/pulkitxm/rasp/releases/download/v0.1.8/rasp-x86_64-apple-darwin.tar.xz",
           verified: "github.com/pulkitxm/rasp/"
-      sha256 "e0fc3672e912c461ee6ed42da35fa7801432b873c8de859de295274f36c6c58e"
+      sha256 "8a1da3ed80d0eef80ca8b45120d1c72535129a3c79880c089a0ec98bbcb8187e"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/pulkitxm/rasp/releases/download/v0.1.7/rasp-aarch64-unknown-linux-musl.tar.xz",
+      url "https://github.com/pulkitxm/rasp/releases/download/v0.1.8/rasp-aarch64-unknown-linux-musl.tar.xz",
           verified: "github.com/pulkitxm/rasp/"
-      sha256 "055d69cdada75c6aec2f338227f1ffcdede49707d01e25f03c9967a7f856c0f2"
+      sha256 "74c4476fb30d4833497254596a6d914fab246243d3103eb5d7ac7f5a658a46a3"
     end
     on_intel do
-      url "https://github.com/pulkitxm/rasp/releases/download/v0.1.7/rasp-x86_64-unknown-linux-musl.tar.xz",
+      url "https://github.com/pulkitxm/rasp/releases/download/v0.1.8/rasp-x86_64-unknown-linux-musl.tar.xz",
           verified: "github.com/pulkitxm/rasp/"
-      sha256 "8418f66a6e4edd31042407ee059a5927a3c580d445aa45b84c0d4bac5f3d4a57"
+      sha256 "1db70c98f4c33a133e6b4b9527a39e6e808c7a60dc061190689f37dc1af660af"
     end
   end
 
